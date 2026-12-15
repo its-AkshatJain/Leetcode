@@ -1,20 +1,29 @@
 class Solution {
 public:
     int m, n;
-    vector<vector<int>> directions = {{0,1}, {0,-1}, {1,0}, {-1,0}};
+    vector<vector<int>> directions = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
 
-    void dfs(vector<vector<int>>& land, int i, int j, int& r2, int& c2) {
+    void bfs(vector<vector<int>>& land, int i, int j, int& r2, int& c2) {
+        queue<pair<int, int>> q;
+        q.push({i, j});
         land[i][j] = 0;
 
-        r2 = max(r2, i);
-        c2 = max(c2, j);
+        while (!q.empty()) {
+            pair<int, int> p = q.front();
+            q.pop();
 
-        for (auto& dir : directions) {
-            int new_i = i + dir[0];
-            int new_j = j + dir[1];
+            r2 = max(r2, p.first);
+            c2 = max(c2, p.second);
 
-            if(new_i >=0 && new_i<m && new_j>=0 && new_j<n && land[new_i][new_j] == 1){
-                dfs(land, new_i, new_j, r2, c2);
+            for (auto& dir : directions) {
+                int new_i = p.first + dir[0];
+                int new_j = p.second + dir[1];
+
+                if (new_i >= 0 && new_i < m && new_j >= 0 && new_j < n &&
+                    land[new_i][new_j] == 1) {
+                    land[new_i][new_j] = 0; // visited
+                    q.push({new_i, new_j});
+                }
             }
         }
     }
@@ -33,7 +42,7 @@ public:
                     int r2 = -1;
                     int c2 = -1;
 
-                    dfs(land, r1, c1, r2, c2);
+                    bfs(land, r1, c1, r2, c2);
                     result.push_back({r1, c1, r2, c2});
                 }
             }
