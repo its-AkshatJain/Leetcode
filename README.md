@@ -314,6 +314,7 @@
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/its-AkshatJain/Leetcode/tree/master/0386-lexicographical-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/its-AkshatJain/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/its-AkshatJain/Leetcode/tree/master/0684-redundant-connection) |
 | [0820-find-eventual-safe-states](https://github.com/its-AkshatJain/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/its-AkshatJain/Leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -351,6 +352,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/its-AkshatJain/Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/its-AkshatJain/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/its-AkshatJain/Leetcode/tree/master/0684-redundant-connection) |
 | [0820-find-eventual-safe-states](https://github.com/its-AkshatJain/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [0945-snakes-and-ladders](https://github.com/its-AkshatJain/Leetcode/tree/master/0945-snakes-and-ladders) |
@@ -859,6 +861,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/its-AkshatJain/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/its-AkshatJain/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/its-AkshatJain/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/its-AkshatJain/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/its-AkshatJain/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/its-AkshatJain/Leetcode/tree/master/0788-rotated-digits) |
 | [0797-rabbits-in-forest](https://github.com/its-AkshatJain/Leetcode/tree/master/0797-rabbits-in-forest) |
@@ -1421,6 +1424,7 @@
 | ------- |
 | [0136-single-number](https://github.com/its-AkshatJain/Leetcode/tree/master/0136-single-number) |
 | [0401-binary-watch](https://github.com/its-AkshatJain/Leetcode/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/its-AkshatJain/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/its-AkshatJain/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/its-AkshatJain/Leetcode/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/its-AkshatJain/Leetcode/tree/master/1009-complement-of-base-10-integer) |
