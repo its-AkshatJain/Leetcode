@@ -1,25 +1,10 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int, vector<int>> adj;
-
-        for (auto edge : edges) {
-            int u = edge[0];
-            int v = edge[1];
-
-            adj[u].push_back(v);
-            adj[v].push_back(u);
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
 
-        int n = adj.size();
-        int result;
-        for (auto [node, ngbr] : adj) {
-            int size = ngbr.size();
-            if (size == n - 1) {
-                result = node;
-            }
-        }
-
-        return result;
+        return edges[0][1];
     }
 };
